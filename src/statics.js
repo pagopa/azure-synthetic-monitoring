@@ -146,7 +146,7 @@ function apiResponseElaborator(metricContext){
           success,
           message : success ? `${response.statusText}` : errorMessage,
           httpStatus : response.status,
-          targetStatus : statusCodeOk ? 1 : 0,
+          targetStatus : success ? 1 : 0,
           targetTlsVersion : extractTlsVersion(response[constants.TLS_VERSION_KEY])
         }
         metricContext.apiMetrics = apiMetrics
