@@ -243,7 +243,7 @@ describe('apiResponseElaborator tests', () => {
     let expectedApiMetric = {
       success : false,
       httpStatus: 200,
-      targetStatus: 1,
+      targetStatus: 0,
       targetTlsVersion: 1.3
     }
     dummyMetricContex.monitoringConfiguration.bodyCompareStrategy = 'contains'
@@ -287,7 +287,7 @@ describe('apiResponseElaborator tests', () => {
     let expectedApiMetric = {
       success : false,
       httpStatus: 200,
-      targetStatus: 1,
+      targetStatus: 0,
       targetTlsVersion: 1.3
     }
 
